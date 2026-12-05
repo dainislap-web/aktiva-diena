@@ -1,0 +1,11 @@
+{
+  "name": "Aktīvā Dienā",
+  "short_name": "Aktīvā Dienā",
+  "description": "Ūdens un kustību ikdienas palīgs",
+  "lang": "lv",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8f6",
+  "theme_color": "#eaf4ef"
+}
